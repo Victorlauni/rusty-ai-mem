@@ -1,0 +1,20 @@
+# Local tool/index state
+.basic-memory/
+*.db
+*.db-wal
+*.db-shm
+
+# Secrets & credentials (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# OS noise
+.DS_Store
+Thumbs.db
